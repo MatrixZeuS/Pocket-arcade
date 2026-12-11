@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Arcade",
+  "description": "Motion-controlled browser game platform played on a big screen with your phone as the controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
